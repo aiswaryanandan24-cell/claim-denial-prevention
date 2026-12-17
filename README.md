@@ -9,6 +9,7 @@ Finds why Medicare claims fail payment review, using real reviewed claims from C
 - Insufficient documentation was the top reason in each of the last three years (43.1% of failed claims in 2025).
 - First nursing home visits (99306) failed review in 301 of 435 claims (69%) over report years 2021-2025. Incorrect coding was involved in 84% of failures in 2023-2025.
 - An early finding about care management codes was downgraded after a year-by-year check showed most claims came from one year.
+- 
   <img width="1348" height="755" alt="powerbi_report" src="https://github.com/user-attachments/assets/2e079d11-f909-4988-bfe3-806e8153c80c" />
 
 
@@ -38,7 +39,6 @@ Test with made-up data: `python tests/test_pipeline.py`
 - "Overturned" lines marked Agree are counted as passed.
 
 - One 2022 line (claim 2268268) has a blank review decision. It is left out of line counts by reason; its claim still counts as failed because its other lines failed.
-<img width="1155" height="650" alt="image" src="https://github.com/user-attachments/assets/81a68bf6-9c60-42da-9380-634f7b308894" />
 
 ## Source
 [CMS CERT dataset](https://data.cms.gov/provider-compliance/fee-for-service-error-rate-improper-payment/medicare-fee-for-service-comprehensive-error-rate-testing)

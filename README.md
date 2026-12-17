@@ -9,6 +9,8 @@ Finds why Medicare claims fail payment review, using real reviewed claims from C
 - Insufficient documentation was the top reason in each of the last three years (43.1% of failed claims in 2025).
 - First nursing home visits (99306) failed review in 301 of 435 claims (69%) over report years 2021-2025. Incorrect coding was involved in 84% of failures in 2023-2025.
 - An early finding about care management codes was downgraded after a year-by-year check showed most claims came from one year.
+  <img width="1348" height="755" alt="powerbi_report" src="https://github.com/user-attachments/assets/2e079d11-f909-4988-bfe3-806e8153c80c" />
+
 
 ## Run it
 ```

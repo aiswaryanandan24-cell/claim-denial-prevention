@@ -36,6 +36,7 @@ Test with made-up data: `python tests/test_pipeline.py`
 - "Overturned" lines marked Agree are counted as passed.
 
 - One 2022 line (claim 2268268) has a blank review decision. It is left out of line counts by reason; its claim still counts as failed because its other lines failed.
+<img width="1155" height="650" alt="image" src="https://github.com/user-attachments/assets/81a68bf6-9c60-42da-9380-634f7b308894" />
 
 ## Source
 [CMS CERT dataset](https://data.cms.gov/provider-compliance/fee-for-service-error-rate-improper-payment/medicare-fee-for-service-comprehensive-error-rate-testing)

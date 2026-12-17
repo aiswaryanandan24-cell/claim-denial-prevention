@@ -1,9 +1,10 @@
-# Claim Denial Prevention Command Center
+# Medicare Payment Integrity Analytics: Why Claims Fail and What to Fix First
 
 ![Python](https://img.shields.io/badge/Python-1F5FBF) ![SQL](https://img.shields.io/badge/SQL-12305A) ![DuckDB](https://img.shields.io/badge/DuckDB-1F5FBF) ![pandas](https://img.shields.io/badge/pandas-12305A) ![Power BI](https://img.shields.io/badge/Power%20BI-1F5FBF) ![JavaScript](https://img.shields.io/badge/HTML%20%2F%20JavaScript-12305A)
 
 Finds why Medicare claims fail payment review, using 694,771 real reviewed claims from CMS's CERT program.
-
+> **Real public data:** This project uses the Comprehensive Error Rate Testing (CERT) files published by CMS, the US agency that runs Medicare, for report years 2011–2025. Each year, CMS reviews a sample of claims to check whether they were paid correctly. The columns used here contain no patient or provider names. [See the CMS dataset](https://data.cms.gov/provider-compliance/fee-for-service-error-rate-improper-payment/medicare-fee-for-service-comprehensive-error-rate-testing)
+> 
 **Live dashboard:** https://aiswaryanandan24-cell.github.io/claim-denial-prevention/
 
 ## Tools used

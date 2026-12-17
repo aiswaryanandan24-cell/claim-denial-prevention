@@ -2,7 +2,7 @@
 
 Finds why Medicare claims fail payment review, using real reviewed claims from CMS's CERT program.
 
-**Live dashboard:** https://YOUR-USERNAME.github.io/claim-denial-prevention/
+**Live dashboard:** https://github.com/aiswaryanandan24-cell/claim-denial-prevention/settings/pages
 
 ## Main findings (within the reviewed sample)
 - In report year 2025, 18.2% of reviewed claims failed (6,827 of 37,581).
